@@ -1,0 +1,15 @@
+data:
+  seed: 42
+  input_file: 2001-2025 Net_generation_United_States_all_sectors_monthly.csv
+  freq: MS
+model:
+  alpha: 0.5
+  season: 12
+output:
+  figures_dir: images
+  figure_format: png
+  figure_dpi: 300
+  font_family: serif
+  figsize:
+  - 12
+  - 6
