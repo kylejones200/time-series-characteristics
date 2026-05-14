@@ -1,7 +1,7 @@
 # Time Series Characteristics
 
-**Published:** 2025-02-19
-**Medium:** [https://medium.com/@kyle-t-jones/time-series-characteristics-17fa451eb5d4](https://medium.com/@kyle-t-jones/time-series-characteristics-17fa451eb5d4)
+Published: 2025-02-19
+Medium: [https://medium.com/@kyle-t-jones/time-series-characteristics-17fa451eb5d4](https://medium.com/@kyle-t-jones/time-series-characteristics-17fa451eb5d4)
 
 ## About
 
