@@ -11,14 +11,7 @@ Time series data can exhibit various patterns that impact forecasting methods an
 
 - Description: A time series with a consistent upward or downward direction over time. - Example: Population growth, inflation rates, or long-term stock market trends. - Importance: Trend detection is essential for long-term forecasting. Simple methods like linear regression or moving averages can model such patterns, while more complex models (e.g., Holt's exponential smoothing) capture trends dynamically.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
