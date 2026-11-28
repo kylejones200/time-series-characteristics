@@ -9,9 +9,10 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import signalplot
 from sklearn.linear_model import LinearRegression
 from statsmodels.tsa.seasonal import seasonal_decompose
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 
 def load_config(config_path=None):
@@ -38,7 +39,6 @@ IMAGES_DIR_MODERN.mkdir(exist_ok=True)
 
 # Set minimalist style
 plt.style.use("default")
-signalplot.apply(font_family="serif")
 
 
 def load_voter_turnout_data(data_path, start_year=1789):
